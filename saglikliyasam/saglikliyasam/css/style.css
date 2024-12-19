@@ -1,0 +1,32 @@
+.resimSlider {
+    height: 500px;
+}
+
+body {
+    font-family: "Inria Sans", sans-serif;
+}
+
+.ayrac {
+    border: none;
+    border-top: 3px solid #000000;
+    max-width: 250px;
+    margin-top: -35px;
+    margin-bottom: 40px;
+}
+
+igri {
+    color: #000000;
+    position: relative;
+    font-size: 40px;
+    border: 5px solid #000000;
+    background-color: #000000;
+}
+
+.baslik{
+    background-color:#d9d9d9;
+}
+
+.kutu{
+    margin-top:100px;
+
+}
