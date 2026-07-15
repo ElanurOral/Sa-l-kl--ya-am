@@ -1,14 +1,17 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Data.Entity;
-using System.Linq;
-using System.Web;
+﻿using System.Data.Entity;
 
 namespace saglikliyasam.Models.Siniflar
 {
     public class Context : DbContext
     {
-        public DbSet<Kayit> kayits { get; set; }
+        public DbSet<KayitModel> kayits { get; set; }
+        public DbSet<ActiveSession> ActiveSessions { get; set; }
+        public DbSet<Log> Logs { get; set; }
+        public Context() : base("Context")
+        {
+            Database.SetInitializer(new CreateDatabaseIfNotExists<Context>());
+        }
+
 
     }
 }

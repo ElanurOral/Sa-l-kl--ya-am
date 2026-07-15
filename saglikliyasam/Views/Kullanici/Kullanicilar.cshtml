@@ -1,0 +1,80 @@
+﻿@using saglikliyasam.Models.Siniflar
+@model List<KayitModel>
+
+
+@{
+    ViewBag.Title = "Kullanicilar";
+    Layout = "~/Views/Shared/MenuLayout.cshtml";
+}
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kayıtlı Kullanıcılar</title>
+    <link rel="stylesheet" href="~/saglikliyasam/css/style.css">
+    <style>
+
+        .container{
+            padding:100px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kayıtlı Kullanıcılar</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>İsim</th>
+                    <th>Soyisim</th>
+                    <th>Telefon</th>
+                    <th>Email</th>
+                    <th>Kullanıcı Adı</th>
+                    <th>Şifre</th>
+                    <th>Rol</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var kullanici in Model)
+                {
+                    <tr>
+                        <td>@kullanici.Id</td>
+                        <td>@kullanici.Isim</td>
+                        <td>@kullanici.Soyisim</td>
+                        <td>@kullanici.Telefon</td>
+                        <td>@kullanici.Email</td>
+                        <td>@kullanici.KullaniciAdi</td>
+                        <td>@kullanici.Sifre</td>
+                        <td>@kullanici.Rol</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

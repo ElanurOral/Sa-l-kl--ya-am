@@ -1,40 +1,82 @@
-﻿using saglikliyasam.Models.Siniflar;
-using System;
-using System.Collections.Generic;
+﻿using System;
+using System.Data.Entity;
 using System.Linq;
-using System.Web;
+using System.Security.Cryptography;
+using System.Text;
 using System.Web.Mvc;
+using saglikliyasam.Models.Siniflar;
 
 namespace saglikliyasam.Controllers
 {
+    [AllowAnonymous]
     public class KayitController : Controller
     {
-        // GET: kayit
-        Context c = new Context();
+        private readonly Context _context = new Context();
+
         public ActionResult Index()
         {
-            var deger = c.kayits.ToList();
-            return View(deger);
+            var kayitlar = _context.kayits.ToList();
+            return View(kayitlar); 
         }
 
-        // GET: YeniKayit
-        [HttpGet]
-        public ActionResult YeniKayit()
-        {
-            return View(); // Boş bir form göster
-        }
-
-        // POST: YeniKayit
         [HttpPost]
-        public ActionResult YeniKayit(Kayit k)
+        public JsonResult Ekle(KayitModel model, string adminSifre)
         {
-            if (ModelState.IsValid) // Model doğrulama kontrolü
+            try
             {
-                c.kayits.Add(k); // Yeni kayıt ekle
-                c.SaveChanges(); // Veritabanına değişiklikleri kaydet
-                return RedirectToAction("Index"); // Başarılı olursa listeye dön
+                if (ModelState.ContainsKey("Rol"))
+                {
+                    ModelState["Rol"].Errors.Clear();
+                }
+
+                // Model doğrulama kontrolü
+                if (!ModelState.IsValid)
+                {
+                    var errors = ModelState.Values
+                        .SelectMany(v => v.Errors)
+                        .Select(e => e.ErrorMessage)
+                        .ToList();
+
+                    return Json(new { success = false, message = "Doğrulama hatası: " + string.Join(", ", errors) });
+                }
+
+                // Admin şifresine göre rol atama
+                if (!string.IsNullOrEmpty(adminSifre) && adminSifre == "admin123")
+                {
+                    model.Rol = "Admin"; // Admin şifresi doğruysa "Admin" rolü atanır
+                }
+                else
+                {
+                    model.Rol = "User"; // Aksi halde "User" rolü atanır
+                }
+
+                // Şifreyi hash'le
+                model.Sifre = HashPassword(model.Sifre);
+
+                _context.kayits.Add(model);
+                _context.SaveChanges(); // Veriyi kaydet
+
+                return Json(new { success = true, message = "Bilgileriniz başarıyla kayıt olmuştur." });
             }
-            return View(k); // Hatalıysa aynı formu göster
+            catch (Exception ex)
+            {
+                return Json(new { success = false, message = "Bir hata oluştu: " + ex.Message });
+            }
         }
+
+        private string HashPassword(string password)
+        {
+            using (SHA256 sha256 = SHA256.Create())
+            {
+                byte[] bytes = sha256.ComputeHash(Encoding.UTF8.GetBytes(password));
+                StringBuilder builder = new StringBuilder();
+                foreach (var b in bytes)
+                {
+                    builder.Append(b.ToString("x2"));
+                }
+                return builder.ToString();
+            }
+        }
+
     }
 }

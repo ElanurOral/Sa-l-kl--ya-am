@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\saglikliyasam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|c:\\users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\views\\giris\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\views\\giris\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\helpers\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\helpers\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\helpers\\redishelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\helpers\\redishelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\controllers\\logcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\controllers\\logcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\filters\\logactionfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\filters\\logactionfilters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\views\\log\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\views\\log\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\models\\siniflar\\activesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\models\\siniflar\\activesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\views\\log\\redisloglar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\views\\log\\redisloglar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\models\\siniflar\\kayitmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\models\\siniflar\\kayitmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\models\\siniflar\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\models\\siniflar\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\filters\\sessionexpireattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\filters\\sessionexpireattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0710EE92-1221-4B78-84AB-EDBF629AE855}|saglikliyasam\\saglikliyasam.csproj|solutionrelative:saglikliyasam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Web.config",
+              "RelativeDocumentMoniker": "saglikliyasam\\Web.config",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Web.config",
+              "RelativeToolTip": "saglikliyasam\\Web.config",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAIYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-09T11:44:20.316Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Helpers\\SessionManager.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Helpers\\SessionManager.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Helpers\\SessionManager.cs",
+              "RelativeToolTip": "saglikliyasam\\Helpers\\SessionManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T07:49:03.221Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Giris\\Index.cshtml",
+              "RelativeDocumentMoniker": "saglikliyasam\\Views\\Giris\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Giris\\Index.cshtml",
+              "RelativeToolTip": "saglikliyasam\\Views\\Giris\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-26T12:03:15.413Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\packages.config",
+              "RelativeDocumentMoniker": "saglikliyasam\\packages.config",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\packages.config",
+              "RelativeToolTip": "saglikliyasam\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-23T11:49:37.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RedisHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Helpers\\RedisHelper.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Helpers\\RedisHelper.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Helpers\\RedisHelper.cs",
+              "RelativeToolTip": "saglikliyasam\\Helpers\\RedisHelper.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAIwAAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T06:56:23.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LogController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Controllers\\LogController.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Controllers\\LogController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Controllers\\LogController.cs",
+              "RelativeToolTip": "saglikliyasam\\Controllers\\LogController.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAgwC8AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T08:20:14.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogActionFilters.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Filters\\LogActionFilters.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Filters\\LogActionFilters.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Filters\\LogActionFilters.cs",
+              "RelativeToolTip": "saglikliyasam\\Filters\\LogActionFilters.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T11:49:07.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Log\\Index.cshtml",
+              "RelativeDocumentMoniker": "saglikliyasam\\Views\\Log\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Log\\Index.cshtml",
+              "RelativeToolTip": "saglikliyasam\\Views\\Log\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-16T08:22:01.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ActiveSession.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Models\\Siniflar\\ActiveSession.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Models\\Siniflar\\ActiveSession.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Models\\Siniflar\\ActiveSession.cs",
+              "RelativeToolTip": "saglikliyasam\\Models\\Siniflar\\ActiveSession.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T10:41:04.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RedisLoglar.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Log\\RedisLoglar.cshtml",
+              "RelativeDocumentMoniker": "saglikliyasam\\Views\\Log\\RedisLoglar.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Log\\RedisLoglar.cshtml",
+              "RelativeToolTip": "saglikliyasam\\Views\\Log\\RedisLoglar.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-16T08:39:14.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KayitModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Models\\Siniflar\\KayitModel.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Models\\Siniflar\\KayitModel.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Models\\Siniflar\\KayitModel.cs",
+              "RelativeToolTip": "saglikliyasam\\Models\\Siniflar\\KayitModel.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T08:26:05.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "saglikliyasam\\App_Start\\FilterConfig.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA4AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T11:53:00.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Models\\Siniflar\\Context.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Models\\Siniflar\\Context.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Models\\Siniflar\\Context.cs",
+              "RelativeToolTip": "saglikliyasam\\Models\\Siniflar\\Context.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T14:07:52.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "saglikliyasam\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "saglikliyasam\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAQwC0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T12:20:41.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SessionExpireAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Filters\\SessionExpireAttribute.cs",
+              "RelativeDocumentMoniker": "saglikliyasam\\Filters\\SessionExpireAttribute.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\saglikliyasam\\saglikliyasam\\Filters\\SessionExpireAttribute.cs",
+              "RelativeToolTip": "saglikliyasam\\Filters\\SessionExpireAttribute.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAuwBAAAABMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T11:06:48.74Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

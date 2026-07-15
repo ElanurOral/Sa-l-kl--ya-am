@@ -1,0 +1,11 @@
+﻿@model List<string>
+@{
+    ViewBag.Title = "Redis Logları";
+}
+<h2>Redis Logları (Son 5 Dakika)</h2>
+<ul>
+    @foreach (var log in Model)
+    {
+        <li>@log</li>
+    }
+</ul>

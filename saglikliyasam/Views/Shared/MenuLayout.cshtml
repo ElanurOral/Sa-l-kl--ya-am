@@ -29,30 +29,55 @@
 
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
                 <ul class="navbar-nav">
-                    <li class="nav-item active">
-                        <a class="nav-link" href="/Anasayfa/Index">Anasayfa<span class="sr-only">(current)</span></a>
-                    </li>
+                    @{
+                        var kullanici = Session["Kullanici"] as saglikliyasam.Models.Siniflar.KayitModel;
+                    }
 
-                    <li class="nav-item active">
-                        <a class="nav-link" href="/DiyetPaketleri/Index">Diyet paketleri<span class="sr-only">(current)</span></a>
-                    </li>
+                    @if (kullanici != null)
+                    {
+                        <!-- Kullanıcı giriş yaptıysa bu menüleri göster -->
+                        <li class="nav-item active">
+                            <a class="nav-link" href="/Anasayfa/Index">Anasayfa<span class="sr-only">(current)</span></a>
+                        </li>
 
-                    <li class="nav-item active">
-                        <a class="nav-link" href="/Galeri/Index">Galeri<span class="sr-only">(current)</span></a>
-                    </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="/DiyetPaketleri/Index">Diyet paketleri<span class="sr-only">(current)</span></a>
+                        </li>
 
-                    <li class="nav-item active pl-5">
-                        <a class="nav-link" href="/Giris/Index">Giriş Yap<span class="sr-only">(current)</span></a>
-                    </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="/Galeri/Index">Galeri<span class="sr-only">(current)</span></a>
+                        </li>
 
-                    <li class="nav-item active">
-                        <a class="nav-link" href="/Kayit/Index">Kayıt Ol<span class="sr-only">(current)</span></a>
-                    </li>
+                        if (kullanici.Rol == "Admin")
+                        {
+                            <li class="nav-item active">
+                                <a class="nav-link" href="@Url.Action("Kullanicilar", "Kullanici")">Kullanıcılar</a>
+                            </li>
+                        }
+
+                        <!-- Çıkış Yap butonu -->
+                        <li class="nav-item active pl-5">
+                            <a class="nav-link" href="/Giris/Logout">Çıkış Yap<span class="sr-only">(current)</span></a>
+                        </li>
+                    }
+                    else
+                    {
+                        <!-- Kullanıcı giriş yapmamışsa sadece giriş ve kayıt menülerini göster -->
+                        <li class="nav-item active pl-5">
+                            <a class="nav-link" href="/Giris/Index">Giriş Yap<span class="sr-only">(current)</span></a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="/Kayit/Index">Kayıt Ol<span class="sr-only">(current)</span></a>
+                        </li>
+                    }
                 </ul>
             </div>
+
+
         </nav>
-    </section>
+</section>
     <!--MENÜ bitiş-->
+
 
     <div class="w3-container">
         @RenderBody()

@@ -1,5 +1,6 @@
 ﻿namespace saglikliyasam.Migrations
 {
+    
     using System;
     using System.Data.Entity;
     using System.Data.Entity.Migrations;
@@ -10,6 +11,7 @@
         public Configuration()
         {
             AutomaticMigrationsEnabled = true;
+            AutomaticMigrationDataLossAllowed = true;
         }
 
         protected override void Seed(saglikliyasam.Models.Siniflar.Context context)

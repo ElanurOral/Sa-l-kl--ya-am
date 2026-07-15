@@ -1,0 +1,22 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Yetki Yok</title>
+</head>
+<body>
+    @if (Session["Kullanici"] == null)
+    {
+        <h1>Giriş yapmadınız!</h1>
+        <a href="/Giris/Index">Giriş Sayfasına Dön</a>
+    }
+    else
+    {
+        <h1>Bu sayfaya erişim izniniz yok!</h1>
+        <a href="/Anasayfa/Index">Ana Sayfaya Dön</a>
+    }
+</body>
+</html>

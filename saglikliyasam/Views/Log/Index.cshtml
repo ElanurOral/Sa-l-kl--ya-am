@@ -1,0 +1,41 @@
+﻿@model IEnumerable<saglikliyasam.Models.Siniflar.Log>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/MenuLayout.cshtml";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+    <h2>Giriş–Çıkış Logları</h2>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Kullanıcı</th>
+                <th>Olay</th>
+                <th>Tarih–Saat</th>
+                <th>IP Adresi</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var log in Model)
+            {
+                <tr>
+                    <td>@log.LogId</td>
+                    <td>@log.UserName</td>
+                    <td>@log.EventType</td>
+                    <td>@log.EventTime.ToString("yyyy-MM-dd HH:mm:ss")</td>
+                    <td>@log.UserIP</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</body>
+</html>

@@ -10,10 +10,13 @@ namespace saglikliyasam.Controllers
     {
         public ActionResult Index()
         {
+            System.Diagnostics.Debug.WriteLine("Index sayfasına erişildi!");
             return View();
         }
+    
 
-        public ActionResult About()
+
+    public ActionResult About()
         {
             ViewBag.Message = "Your application description page.";
 
